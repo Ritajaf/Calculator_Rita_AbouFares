@@ -1,11 +1,12 @@
-# Lab 6 Automatic Build Using PyBuilder
+# Python Calculator with PyBuilder
 
-**Student:** Rita AbouFares  
-**Course:** EECE 435L  
-**Project:** `calculator_Rita_AbouFares`  
-**Version:** `0.1`
+A Python calculator project demonstrating automated unit testing and local
+package creation with PyBuilder. The calculator includes basic arithmetic,
+modulus, exponentiation, and square root operations.
 
-This project implements a Python calculator and uses PyBuilder to automate unit testing and creation of a local distribution. It completes the graded calculator exercise by adding modulus, exponentiation, and square root functions with unit tests. The optional Makefile exercise is not included.
+## Technologies
+
+Python, unittest, PyBuilder.
 
 ## Project Structure
 
@@ -123,3 +124,7 @@ The `publish` task creates local build output. Uploading the project to GitHub o
 The unit test configuration points PyBuilder to `tests/unittest/calculator_Rita_AbouFares` and selects modules matching `test_*`. This allows PyBuilder to discover the tests in the assignment's directory layout.
 
 With this configuration, one command runs all unit tests, while the default build command also creates the distribution. PyBuilder manages the task sequence and reports whether the build succeeded or failed.
+
+## Academic context
+
+Developed for EECE 435L as an exercise in automated testing and build workflows.
